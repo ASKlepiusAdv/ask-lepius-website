@@ -1,9 +1,7 @@
 title: ASKlepius Advisors
 tagline: Guiding innovative health-tech to better health
 description: ASKlepius Advisors helps health-tech companies turn innovative solutions into revenue, with commercialization strategy, messaging, sales enablement and fractional sales and marketing leadership across the U.S., Canada and beyond.
-url: https://asklepiusadv.github.io
-# TEST ADDRESS: remove baseurl and set url to https://ask-lepius.com at go-live
-baseurl: /ask-lepius-website
+url: https://ask-lepius.com
 lang: en
 timezone: America/Vancouver
 markdown: kramdown
