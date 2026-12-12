@@ -1,0 +1,159 @@
+# Pages CMS configuration: defines the editing screens at app.pagescms.org
+media:
+  input: assets/img
+  output: /assets/img
+content:
+  - name: posts
+    label: Insights (articles)
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date, title]
+      default: {sort: date, order: desc}
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: date, label: Publish date, type: date, required: true}
+      - {name: excerpt, label: Short summary (optional), type: text}
+      - {name: image, label: Feature image (optional), type: image}
+      - {name: body, label: Article, type: rich-text}
+  - name: home
+    label: Home page
+    type: file
+    path: _data/home.yml
+    format: yaml
+    fields:
+      - name: hero
+        label: Top of page
+        type: object
+        fields:
+          - {name: title, label: Headline, type: string}
+          - {name: intro, label: Introduction, type: text}
+          - {name: button, label: Button text, type: string}
+          - name: facts
+            label: Key facts
+            type: object
+            list: true
+            fields:
+              - {name: big, label: Figure, type: string}
+              - {name: small, label: Caption, type: string}
+      - {name: pains_title, label: "'Sound familiar' heading", type: string}
+      - {name: pains_intro, label: "'Sound familiar' intro", type: text}
+      - name: pains
+        label: Client situations
+        type: object
+        list: true
+        fields:
+          - {name: quote, label: What the client says, type: string}
+          - {name: detail, label: Explanation, type: string}
+          - {name: service, label: Related service, type: string}
+      - {name: services_title, label: Services heading, type: string}
+      - {name: services_intro, label: Services intro, type: text}
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - {name: name, label: Service, type: string}
+          - {name: outcome, label: Outcome line, type: string}
+          - {name: text, label: Description, type: text}
+      - name: capabilities
+        label: Everything we support (grouped list)
+        type: object
+        list: true
+        fields:
+          - {name: area, label: Area, type: string}
+          - {name: items, label: Items, type: string, list: true}
+      - name: cross_border
+        label: Cross-border section
+        type: object
+        fields:
+          - {name: title, label: Heading, type: string}
+          - {name: intro, label: Introduction, type: text}
+          - name: points
+            label: Differences
+            type: object
+            list: true
+            fields:
+              - {name: name, label: Heading, type: string}
+              - {name: text, label: Description, type: text}
+      - {name: approach_title, label: Approach heading, type: string}
+      - {name: approach_intro, label: Approach intro, type: text}
+      - name: steps
+        label: Approach steps
+        type: object
+        list: true
+        fields:
+          - {name: name, label: Step, type: string}
+          - {name: text, label: Description, type: text}
+      - {name: results_title, label: Testimonials heading, type: string}
+      - name: clients
+        label: Client logos
+        type: object
+        list: true
+        fields:
+          - {name: name, label: Company name, type: string}
+          - {name: logo, label: Logo, type: image}
+      - name: featured
+        label: Featured testimonial
+        type: object
+        fields:
+          - name: stats
+            label: Result figures
+            type: object
+            list: true
+            fields:
+              - {name: big, label: Figure, type: string}
+              - {name: small, label: Caption, type: string}
+          - {name: quote, label: Quote, type: text}
+          - {name: who, label: Attribution, type: string}
+      - name: testimonials
+        label: Testimonials
+        type: object
+        list: true
+        fields:
+          - {name: quote, label: Quote, type: text}
+          - {name: who, label: Attribution, type: string}
+      - name: about
+        label: Our team
+        type: object
+        fields:
+          - {name: title, label: Heading, type: string}
+          - {name: intro, label: Introduction, type: text}
+          - name: team
+            label: Areas of expertise
+            type: object
+            list: true
+            fields:
+              - {name: name, label: Expertise, type: string}
+              - {name: text, label: Description, type: text}
+          - {name: more_title, label: Last card heading, type: string}
+          - {name: more_text, label: Last card text, type: text}
+          - {name: leader_title, label: Eric heading, type: string}
+          - {name: photo, label: Eric photo, type: image}
+          - {name: bio, label: Eric biography, type: text}
+          - {name: tags, label: Badges, type: string, list: true}
+          - {name: linkedin, label: LinkedIn address, type: string}
+      - {name: name_title, label: "'Why ASKlepius' heading", type: string}
+      - {name: name_intro, label: "'Why ASKlepius' first paragraph", type: text}
+      - {name: name_body, label: "'Why ASKlepius' second paragraph", type: text}
+      - {name: insights_title, label: Articles heading, type: string}
+      - {name: insights_intro, label: Articles intro, type: text}
+      - name: contact
+        label: Contact section
+        type: object
+        fields:
+          - {name: title, label: Heading, type: string}
+          - {name: intro, label: Introduction, type: text}
+          - {name: email, label: Email, type: string}
+          - {name: phone_us, label: U.S. phone, type: string}
+          - {name: phone_ca, label: Canada phone, type: string}
+  - name: privacy
+    label: Privacy policy
+    type: file
+    path: privacy-policy.md
+    fields:
+      - {name: title, label: Title, type: string}
+      - {name: body, label: Text, type: rich-text}

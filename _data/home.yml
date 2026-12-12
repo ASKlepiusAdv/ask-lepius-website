@@ -1,0 +1,173 @@
+# Homepage content. Edit in Pages CMS (Home page) or directly here.
+hero:
+  title: Turn your health-tech innovation into revenue.
+  intro: Great solutions don't sell themselves in healthcare. ASKlepius Advisors helps health-tech companies pinpoint where their real value lies, say it in words buyers act on, and build the sales engine to scale it, in the U.S., Canada and overseas.
+  button: Start a conversation
+  facts:
+    - big: 30+ years
+      small: bringing new solutions to healthcare buyers
+    - big: U.S., Canada & overseas
+      small: public, private and mixed health systems
+    - big: Fractional
+      small: or project-based, short or long term
+
+pains_title: Sound familiar?
+pains_intro: Healthcare is semi-regulated, semi-private, semi-socialized and full of surprises. These are the moments our clients usually call us.
+pains:
+  - quote: We get great meetings, but nothing closes.
+    detail: Often the issue is the message, not the product.
+    service: Messaging & ICP
+  - quote: Early sales came easily. Now growth has stalled.
+    detail: Your sales process may not match how customers buy.
+    service: Sales enablement
+  - quote: We need senior sales leadership, but not a full-time hire.
+    detail: Experienced leadership for your team or your key deals.
+    service: Fractional leadership
+  - quote: We're building, but the path to revenue isn't clear.
+    detail: Integrate commercial and regulatory strategy into the product.
+    service: Product-market fit
+  - quote: We're winning at home, but the next country is a different game.
+    detail: Each health system buys, pays and regulates differently.
+    service: Market expansion
+  - quote: We're weighing an investment in a new technology.
+    detail: See how its value will stack up before you commit.
+    service: Investment
+
+services_title: How we help
+services_intro: Strategy when you need clarity, hands-on execution when you need momentum. We step in as an advisor, as your fractional sales and marketing leader, or as an extension of your team.
+services:
+  - name: Fractional sales & marketing leadership
+    outcome: Senior leadership without the full-time cost
+    text: Lead and coach your team, put sales enablement in place for greater efficiency, or step in to manage specific deals, including quota-carrying sales.
+  - name: Commercialization strategy
+    outcome: Know exactly where your value and opportunity are
+    text: For truly innovative solutions, the hardest part is conveying value to the right audience. We define where the real value sits and which healthcare sub-markets will pay for it, before you spend on go-to-market.
+  - name: Commercialization tactics
+    outcome: Reach the right stakeholders with the right message
+    text: We develop the messages, methods and business models that get attention, and the teams and resources to sell directly, through partners, or both.
+  - name: Sales enablement
+    outcome: A pipeline you can see, predict and grow
+    text: A defined sales methodology aligned to how your customers buy, marketing that works with sales like a hand in a glove, and metrics that track progress overall and deal by deal.
+  - name: Ideal customer profile & messaging
+    outcome: Turn meetings into momentum
+    text: When conversations go nowhere, it's often the message. We reframe what your solution accomplishes so every stakeholder in the room sees an immediate benefit.
+  - name: Market expansion
+    outcome: Cross borders with confidence
+    text: Every health system is different, so what sells in one country can stall in the next. We help you test whether your solution fits another market, then build the strategy, partnerships and tactics to win there.
+  - name: Product-market fit & product
+    outcome: Less waste, faster to break-even
+    text: Building before the commercial path is defined risks time and capital. We integrate commercial and regulatory strategy into product strategy to speed time to revenue and reduce the capital you need.
+  - name: Investment advisory
+    outcome: Invest with eyes open
+    text: Considering an investment in a new technology, inside your company or as an outside investor? We assess the market, competitive forces and how the value proposition is likely to be received.
+
+capabilities:
+  - area: Go-to-customer strategy
+    items: [B2B, B2B2C and B2C models, Selling via channel partners, "Cross-border strategies, tactics and partnerships"]
+  - area: Sales leadership & execution
+    items: ["Fractional, quota-carrying sales", Defining and implementing sales methodology, Team oversight and management, "CRM configuration, management and coaching", Sales training and mentoring, Recruiting and onboarding]
+  - area: Marketing
+    items: [Lead generation strategies, Campaign design, Differentiated messaging, Content creation and review, Competitive analysis, Partnering support and management]
+  - area: Product, value & pricing
+    items: [Defining product differentiation, Prioritizing target market segments, Value propositions by segment, Packaging and pricing assessment, Value-based pricing]
+  - area: Regulatory & corporate
+    items: [Regulatory strategies for commercialization, Corporate structure and governance, Advisory board support]
+
+cross_border:
+  title: Crossing borders is where good solutions stall.
+  intro: A solution that wins in one health system can stall in the next. The U.S., Canada and overseas markets each have their own mix of public and private funding, buyers, regulators and culture, and success at home rarely transfers on its own. We've sold across these borders for decades, and help you plan for the differences before they cost you a year.
+  points:
+    - name: Who pays
+      text: Private insurers and employers, single-payer provincial plans, national health services, or the patient. Each changes your business model and pricing.
+    - name: Who buys
+      text: Health systems, group purchasing organizations, provincial health authorities, national procurement frameworks, clinics or consumers. Each has its own process and timeline.
+    - name: Who approves
+      text: US FDA, Health Canada, the NHS and other regulators, plus privacy and data-residency rules that differ by country and often by province or state.
+
+approach_title: Commercial strategy first, then everything else.
+approach_intro: Too many health-tech teams build the MVP first and look for buyers later. We put the path to revenue at the centre of the process re-aligning everything so product, marketing and sales all pull the same way.
+steps:
+  - name: Find the value
+    text: Pinpoint the high-value problem you solve and the buyers and sub-markets that feel it most.
+  - name: Sharpen the message
+    text: "Describe your solution in terms each stakeholder cares about: clinical, operational, financial."
+  - name: Build the engine
+    text: Sales methodology, enablement, CRM and metrics aligned to how healthcare actually buys.
+  - name: Scale and expand
+    text: Grow the team, add partners, and take what works into new markets and countries.
+
+results_title: What clients say
+clients:
+  - name: Chemac
+    logo: /assets/img/clients/chemac.webp
+  - name: Firstline
+    logo: /assets/img/clients/firstline.webp
+  - name: Hucu.ai
+    logo: /assets/img/clients/hucu.webp
+  - name: MyViva
+    logo: /assets/img/clients/myviva.webp
+  - name: OncoGenesis
+    logo: /assets/img/clients/oncogenesis.webp
+  - name: Orion Health
+    logo: /assets/img/clients/orion-health.webp
+  - name: Tickit Health
+    logo: /assets/img/clients/tickit-health.webp
+  - name: Welldoc
+    logo: /assets/img/clients/welldoc.webp
+featured:
+  stats:
+    - big: "40"
+      small: new leads
+    - big: 25%
+      small: from physician / NP groups
+    - big: $20K
+      small: new ARR, $8.6K from upsells
+  quote: Our investments in sales coaching and lead generation [with ASKlepius] have paid out well… Most exciting is that $8,600 of this amount is through upsells, further validating that [our] capabilities are far superior to [competitive] solutions and therefore able to justify higher prices.
+  who: Client A, health-tech company
+testimonials:
+  - quote: Eric instantly made himself a valued and essential member of our team… He is able to “see the forest for the trees” in every situation and is equally comfortable to dig into the details with us. Overall, our company is better for his involvement.
+    who: Client B
+  - quote: "[ASKlepius] has the unique capability to grasp theoretical and practical aspects of bringing novel solutions to the health & wellness markets, and combine them into workable solutions… Clear recommendations can then be implemented. We expect to hire [ASKlepius] again on future projects."
+    who: Client C
+  - quote: Eric is one of the best business development people working in the healthcare software and services industry… I would never hesitate to entrust my company's mission to him.
+    who: Client E
+  - quote: I have always been impressed by [ASKlepius'] commitment to delivering solutions that have the potential to improve patient care and healthcare delivery.
+    who: Client D
+  - quote: He is an exceptional strategist, a very effective relational sales executive, and one of the sharpest business professionals I know. He understands the potential of healthcare technology from the inside out.
+    who: Colleague who both managed and reported to Eric
+
+about:
+  title: A team built for healthcare commercialization
+  intro: ASKlepius Advisors is a collaborative of seasoned specialists who have spent their careers bringing new solutions into healthcare. We assemble the right expertise for each engagement, so you get senior people in every discipline your project needs, without hiring them full time.
+  team:
+    - name: Sales & business development
+      text: Decades of carrying quotas and building contact lists. We can be your sales team, or lead, manage and coach the one you have.
+    - name: Market dynamics
+      text: How health systems differ between countries, provinces and regions, and what that means for entering a new market or segment.
+    - name: Product management & marketing
+      text: Value proposition, pricing, positioning, branding, content, campaigns, lead generation, social media, privacy and security.
+    - name: Partnerships
+      text: Collaborations with other solutions and companies that shorten the path to revenue and market penetration.
+    - name: Finance, M&A & regulatory
+      text: Strategy and corporate positioning, plus experience leading products through US FDA, Health Canada, NHS and ISO processes.
+  more_title: And more, as you need it
+  more_text: Our network of trusted experts lets us add specialized skills and capacity quickly, so your project hits its goals on time.
+  leader_title: Led by Eric Gombrich, founding principal
+  photo: /assets/img/headshot.webp
+  bio: Eric has spent more than 30 years bringing transformational solutions into healthcare and wellness in the U.S., Canada and overseas. He has taken businesses from gestation to operational profitability and exit, in roles spanning sales, sales and marketing leadership, implementation and account management, and full P&L responsibility as CEO. He knows the business models of both privatized and socialized health systems from the inside, and is both a U.S. and Canadian citizen.
+  tags: [US FDA, Health Canada, NHS, ISO, B2B · B2B2C · B2C, Cross-border]
+  linkedin: https://www.linkedin.com/in/ericgombrich
+
+name_title: Why “ASKlepius”?
+name_intro: Asklepios (ask-LEP-ee-us) was the Greek god of medicine, usually shown as a kindly, bearded man holding a serpent-entwined staff, still the symbol of medicine today. His followers formed the ancient guild of doctors.
+name_body: We borrowed the name because healthcare is unlike any other industry, regulated, ethical, emotional and full of nuance. Introducing something new into it takes accumulated wisdom. So if you have a question, just ASK.
+
+insights_title: Insights
+insights_intro: Practical thinking on selling innovation into healthcare.
+
+contact:
+  title: Have an innovation to bring to market? Just ASK.
+  intro: Tell us where you're stuck, whether that's strategy, messaging, a stalled pipeline or a new market. A first conversation costs nothing and you'll leave with a clearer next step.
+  email: info@ask-lepius.com
+  phone_us: +1 (415) 814-0333
+  phone_ca: +1 (250) 540-3702

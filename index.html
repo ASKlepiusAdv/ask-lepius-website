@@ -1,0 +1,138 @@
+---
+layout: default
+title: Health-tech commercialization advisors
+---
+{% assign h = site.data.home %}
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>{{ h.hero.title }}</h1>
+      <p class="lede">{{ h.hero.intro }}</p>
+      <div class="ctas">
+        <a class="btn pri" href="#contact">{{ h.hero.button }}</a>
+        <a class="btn sec" href="#services">See how we help</a>
+      </div>
+      <div class="facts">
+        {% for f in h.hero.facts %}<div><strong>{{ f.big }}</strong>{{ f.small }}</div>{% endfor %}
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">{% include hero-art.svg %}</div>
+  </div>
+</section>
+
+<section class="pains band" aria-labelledby="p-h">
+  <div class="wrap">
+    <h2 id="p-h">{{ h.pains_title }}</h2>
+    <p class="lede">{{ h.pains_intro }}</p>
+    <div class="grid3">
+      {% for p in h.pains %}<div class="pain"><q>“{{ p.quote }}”</q><span>{{ p.detail }}</span><br><a href="#services">{{ p.service }} →</a></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services" aria-labelledby="s-h">
+  <div class="wrap">
+    <h2 id="s-h">{{ h.services_title }}</h2>
+    <p class="lede">{{ h.services_intro }}</p>
+    <div class="svc">
+      {% for s in h.services %}<article><h3>{{ s.name }}</h3><div class="out">{{ s.outcome }}</div><p>{{ s.text }}</p></article>{% endfor %}
+    </div>
+    <details class="caps">
+      <summary><span class="show">Show everything we routinely support</span><span class="hide">Hide the full list</span></summary>
+      <div class="capgrid">
+        {% for c in h.capabilities %}<div><h3>{{ c.area }}</h3><ul>{% for i in c.items %}<li>{{ i }}</li>{% endfor %}</ul></div>{% endfor %}
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="xb band" id="cross-border" aria-labelledby="x-h">
+  <div class="wrap">
+    <h2 id="x-h">{{ h.cross_border.title }}</h2>
+    <p class="lede">{{ h.cross_border.intro }}</p>
+    <div class="xgrid">
+      {% for x in h.cross_border.points %}<div><h3>{{ x.name }}</h3><p>{{ x.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="approach band" id="approach" aria-labelledby="a-h">
+  <div class="wrap">
+    <h2 id="a-h">{{ h.approach_title }}</h2>
+    <p class="lede" style="color:#d5ebe8">{{ h.approach_intro }}</p>
+    <div class="steps">
+      {% for s in h.steps %}<div class="step"><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="results" aria-labelledby="r-h">
+  <div class="wrap">
+    <h2 id="r-h">{{ h.results_title }}</h2>
+    <p class="lede">Organizations we've worked with include:</p>
+    <div class="logos">{% for c in h.clients %}<img src="{{ c.logo | relative_url }}" alt="{{ c.name }}" height="40">{% endfor %}</div>
+    <div class="quotes">
+      <figure class="big">
+        <div class="stat">{% for s in h.featured.stats %}<div><b>{{ s.big }}</b><span>{{ s.small }}</span></div>{% endfor %}</div>
+        <blockquote>“{{ h.featured.quote }}”</blockquote>
+        <figcaption>{{ h.featured.who }}</figcaption>
+      </figure>
+      {% for t in h.testimonials %}<figure><blockquote>“{{ t.quote }}”</blockquote><figcaption>{{ t.who }}</figcaption></figure>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="about band" id="about" aria-labelledby="ab-h" style="background:var(--sand)">
+  <div class="wrap">
+    <h2 id="ab-h">{{ h.about.title }}</h2>
+    <p class="lede">{{ h.about.intro }}</p>
+    <div class="team">
+      {% for m in h.about.team %}<div><h3>{{ m.name }}</h3><p>{{ m.text }}</p></div>{% endfor %}
+      <div class="more"><h3>{{ h.about.more_title }}</h3><p>{{ h.about.more_text }}</p></div>
+    </div>
+    <div class="lead">
+      <img src="{{ h.about.photo | relative_url }}" alt="Eric Gombrich, founding principal of ASKlepius Advisors" width="600" height="600">
+      <div>
+        <h3 class="sub">{{ h.about.leader_title }}</h3>
+        <p>{{ h.about.bio }}</p>
+        <div class="tags">{% for t in h.about.tags %}<span>{{ t }}</span>{% endfor %}</div>
+        <p><a class="btn sec" href="{{ h.about.linkedin }}" style="color:var(--ink)">Eric on LinkedIn</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="name band" id="name" aria-labelledby="n-h">
+  <div class="wrap">
+    <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Asklepius Advisors logo: a blue cross with a gold heartbeat line" width="800" height="370">
+    <div>
+      <h2 id="n-h">{{ h.name_title }}</h2>
+      <p class="lede">{{ h.name_intro }}</p>
+      <p>{{ h.name_body }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="insights" aria-labelledby="i-h">
+  <div class="wrap">
+    <h2 id="i-h">{{ h.insights_title }}</h2>
+    <p class="lede">{{ h.insights_intro }}</p>
+    <div class="posts">
+      {% for p in site.posts limit:6 %}<a href="{{ p.url | relative_url }}"><time>{{ p.date | date: '%B %Y' }}</time><h3>{{ p.title }}</h3></a>{% endfor %}
+    </div>
+    <p style="margin-top:24px"><a class="btn sec" href="{{ '/insights/' | relative_url }}">See all articles</a></p>
+  </div>
+</section>
+
+<section class="contact band" id="contact" aria-labelledby="c-h">
+  <div class="wrap">
+    <h2 id="c-h">{{ h.contact.title }}</h2>
+    <p class="lede">{{ h.contact.intro }}</p>
+    <div class="ctas"><a class="btn pri" href="mailto:{{ h.contact.email }}?subject=Let%27s%20talk">Email {{ h.contact.email }}</a></div>
+    <dl>
+      <div><dt>Email</dt><dd>{{ h.contact.email }}</dd></div>
+      <div><dt>U.S.</dt><dd><a href="tel:{{ h.contact.phone_us | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">{{ h.contact.phone_us }}</a></dd></div>
+      <div><dt>Canada</dt><dd><a href="tel:{{ h.contact.phone_ca | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">{{ h.contact.phone_ca }}</a></dd></div>
+    </dl>
+  </div>
+</section>

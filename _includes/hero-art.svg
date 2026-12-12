@@ -1,0 +1,26 @@
+<svg viewBox="0 0 480 460">
+        <defs>
+          <linearGradient id="cx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c39c4"/><stop offset="1" stop-color="#1a25a8"/></linearGradient>
+          <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity=".22"/></linearGradient>
+          <linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#e3c45a"/><stop offset="1" stop-color="#c29f1c"/></linearGradient>
+        </defs>
+        <circle cx="240" cy="230" r="215" fill="#ffffff" opacity=".05"/>
+        <circle cx="240" cy="230" r="150" fill="#ffffff" opacity=".05"/>
+        <path d="M184 34h112v124h124v112H296v152H184V270H60V158h124z" fill="#0a0f33" transform="translate(10 12)"/>
+        <path d="M184 34h112v124h124v112H296v152H184V270H60V158h124z" fill="url(#cx)"/>
+        <path d="M184 34h112v8H192v124H68v-8h116z" fill="#5a64d6" opacity=".6"/>
+        <rect x="60" y="158" width="124" height="112" fill="url(#fade)"/>
+        <path d="M296 270v152h-8V270z M420 270H296v-8h124z" fill="#111a6e" opacity=".6"/>
+        <path d="M14 262h22 M50 262h40" stroke="#c29f1c" stroke-width="9" stroke-linecap="round"/>
+        <polyline points="104,262 132,238 154,262 176,262 196,300 222,170 246,262 270,240 290,240 312,226 336,104 360,228 384,196 408,196 452,96" fill="none" stroke="#0a0f3a" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" opacity=".35" transform="translate(4 6)"/>
+        <polyline points="104,262 132,238 154,262 176,262 196,300 222,170 246,262 270,240 290,240 312,226 336,104 360,228 384,196 408,196 452,96" fill="none" stroke="url(#gd)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M452 96l-22 6 14 16z" fill="#c29f1c"/>
+        <g font-family="Hanken Grotesk,system-ui,sans-serif" font-size="15" font-weight="700" fill="#fff">
+          <circle cx="50" cy="262" r="0"/>
+          <text x="14" y="296">Innovation</text>
+          <circle cx="222" cy="170" r="6" fill="#fff"/><text x="232" y="160">Real value</text>
+          <circle cx="336" cy="104" r="6" fill="#fff"/><text x="232" y="86">Clear message</text>
+          <circle cx="408" cy="196" r="6" fill="#fff"/><text x="368" y="234">Right buyers</text>
+          <text x="352" y="58" fill="#f0d98a">Revenue &amp; scale</text>
+        </g>
+      </svg>

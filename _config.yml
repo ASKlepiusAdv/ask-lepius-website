@@ -1,0 +1,19 @@
+title: ASKlepius Advisors
+tagline: Guiding innovative health-tech to better health
+description: ASKlepius Advisors helps health-tech companies turn innovative solutions into revenue, with commercialization strategy, messaging, sales enablement and fractional sales and marketing leadership across the U.S., Canada and beyond.
+url: https://ask-lepius.com
+lang: en
+timezone: America/Vancouver
+markdown: kramdown
+permalink: /:slug/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+feed:
+  path: feed/index.xml
+exclude: [scripts, README.md, .pages.yml]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
