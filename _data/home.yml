@@ -115,23 +115,24 @@ clients:
   - name: Welldoc
     logo: /assets/img/clients/welldoc.webp
 featured:
+  label: Example engagement
   stats:
     - big: "40"
       small: new leads
     - big: 25%
       small: from physician / NP groups
     - big: $20K
-      small: new ARR, $8.6K from upsells
-  quote: Our investments in sales coaching and lead generation [with ASKlepius] have paid out well… Most exciting is that $8,600 of this amount is through upsells, further validating that [our] capabilities are far superior to [competitive] solutions and therefore able to justify higher prices.
+      small: new MRR, $8.6K from upsells
+  quote: Our investments in sales coaching and lead generation with ASKlepius have paid out well… Most exciting is that $8,600 of this amount is through upsells, further validating that our capabilities are far superior to competitive solutions and therefore able to justify higher prices.
   who: Client A, health-tech company
 testimonials:
   - quote: Eric instantly made himself a valued and essential member of our team… He is able to “see the forest for the trees” in every situation and is equally comfortable to dig into the details with us. Overall, our company is better for his involvement.
     who: Client B
-  - quote: "[ASKlepius] has the unique capability to grasp theoretical and practical aspects of bringing novel solutions to the health & wellness markets, and combine them into workable solutions… Clear recommendations can then be implemented. We expect to hire [ASKlepius] again on future projects."
+  - quote: "ASKlepius has the unique capability to grasp theoretical and practical aspects of bringing novel solutions to the health & wellness markets, and combine them into workable solutions… Clear recommendations can then be implemented. We expect to hire ASKlepius again on future projects."
     who: Client C
   - quote: Eric is one of the best business development people working in the healthcare software and services industry… I would never hesitate to entrust my company's mission to him.
     who: Client E
-  - quote: I have always been impressed by [ASKlepius'] commitment to delivering solutions that have the potential to improve patient care and healthcare delivery.
+  - quote: I have always been impressed by ASKlepius' commitment to delivering solutions that have the potential to improve patient care and healthcare delivery.
     who: Client D
   - quote: He is an exceptional strategist, a very effective relational sales executive, and one of the sharpest business professionals I know. He understands the potential of healthcare technology from the inside out.
     who: Colleague who both managed and reported to Eric

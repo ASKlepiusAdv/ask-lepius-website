@@ -73,6 +73,7 @@ title: Health-tech commercialization advisors
     <div class="logos">{% for c in h.clients %}<img src="{{ c.logo | relative_url }}" alt="{{ c.name }}" height="40">{% endfor %}</div>
     <div class="quotes">
       <figure class="big">
+        {% if h.featured.label %}<span class="eg">{{ h.featured.label }}</span>{% endif %}
         <div class="stat">{% for s in h.featured.stats %}<div><b>{{ s.big }}</b><span>{{ s.small }}</span></div>{% endfor %}</div>
         <blockquote>“{{ h.featured.quote }}”</blockquote>
         <figcaption>{{ h.featured.who }}</figcaption>

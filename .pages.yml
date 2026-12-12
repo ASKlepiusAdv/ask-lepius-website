@@ -100,6 +100,7 @@ content:
         label: Featured testimonial
         type: object
         fields:
+          - {name: label, label: Label above the box, type: string}
           - name: stats
             label: Result figures
             type: object

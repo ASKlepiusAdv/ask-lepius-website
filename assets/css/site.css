@@ -98,6 +98,7 @@ details.caps{border:1px solid var(--line);border-left:4px solid var(--teal2)}
 .quotes{columns:3 300px;column-gap:22px}
 figure{break-inside:avoid;margin:0 0 22px;background:var(--sand);border-radius:14px;padding:24px}
 figure.big{background:var(--teal);color:#fff}
+.eg{display:inline-block;background:var(--coral);color:#14110a;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;margin-bottom:16px}
 figure.big figcaption{color:#c9ccf5}
 blockquote{margin:0 0 12px;font-size:16.5px}
 figure.big blockquote{font-size:19px;font-weight:600}
