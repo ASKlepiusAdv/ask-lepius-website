@@ -6,7 +6,6 @@ excerpt: "As economic pressures continue to mount on healthcare providers and pa
 image: "/assets/img/posts/how-to-write-a-killer-case-study-that-converts-clients-1520x800-1.png"
 ---
 
-Read Time:5 Minute, 30 Second 
 As economic pressures continue to mount on healthcare providers and payers alike, sellers continue to be pressed to demonstrate the *impact* their solutions will or might have once implemented.  Demonstrating what benefits the solution will imbue is a core element of value\-based selling.
 
 As such sellers commonly develop case studies based on what current clients have accomplished with the implementation of their products or services.  Examples in healthcare include such things as:
@@ -40,45 +39,3 @@ So what do you’re case studies convey?  Are they demonstrating the impact a s
 Furthermore, when considering the competition are you broadly consider all potential solutions to the specific problem?  Or only solutions “like yours?”  This is where “do nothing” often\-times wins out in the end.
 
 This is why competitive understanding and differentiation is so crucial. ![](/assets/img/posts/credit-Adwo-shutterstock-300x200.jpg) And why it should be problem\-centric and not solution\-centric. It is also why ongoing account management efforts can be crucial as well as we continually update the library of use\-cases and impact studies that inform our case studies.  Without these efforts as part of the business, you might find yourself like Gutenberg discussing how you can improve productivity of printing while ebooks put you out of business.  Or perhaps a more modern example, you may be the Blockbuster competing with Netflix.  Does anyone even remember Blockbuster?
-
- 
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-1
-100 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

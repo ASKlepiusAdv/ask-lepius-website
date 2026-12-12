@@ -5,8 +5,6 @@ permalink: "/where-are-you-sailing-to/"
 excerpt: "By Eric Gombrich As a sailboat racer I’ve long appreciated the importance of knowing my singular destination.  The difference between winning and losing after days of racing can often times be determined by mere seconds.  During the journey, any ambiguity in the specific destination sought can be th"
 ---
 
-Read Time:7 Minute, 21 Second 
-
 *By Eric Gombrich*
 
 As a sailboat racer I’ve long appreciated the importance of knowing my singular destination.  The difference between winning and losing after days of racing can often times be determined by mere seconds.  During the journey, any ambiguity in the specific destination sought can be the difference between victory and defeat. Any distraction of a tactic supplanting the 1 true goal can be devastating.
@@ -70,47 +68,3 @@ This is hard stuff.  Far too many organizations I’ve worked with wrestle with
 How about your organization?  Is your ‘True North’ clearly defined, and understood by everyone on the team?  Or are you suffering from ambiguity in what the real destination is?
 
 May your seas be calm, and fair winds at your back; happy sailing.
-
- [![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
- 0 %
-
- [![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0  
-
-0 %
-
- [![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0  
-
-0 %
-
- [![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
- 0 %
-
- [![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0  
-
-0 %
-
- [![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0  
-
-0 %

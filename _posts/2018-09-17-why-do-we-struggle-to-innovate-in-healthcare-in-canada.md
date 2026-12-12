@@ -5,8 +5,6 @@ permalink: "/why-do-we-struggle-to-innovate-in-healthcare-in-canada/"
 excerpt: "By Eric Gombrich Canada is an incredible country.  We maintain one of the most sought-after standards of living, and an exceptional quality of life.  We even have a pretty good healthcare system, regardless of the various rankings based on narrowly-defined criteria.  We also have one of the most act"
 ---
 
-Read Time:3 Minute, 23 Second 
-
 *By Eric Gombrich*
 
 Canada is an incredible country.  We maintain one of the most sought\-after standards of living, and an exceptional quality of life.  We even have a pretty good healthcare system, regardless of the various rankings based on narrowly\-defined criteria. 
@@ -28,43 +26,3 @@ Combine these realities with a capital\-constrained entrepreneur or innovator an
 While I love living in Canada and am humbled by the intelligence and scientific work here, I’m inclined to look elsewhere as a focus for the commercialization aspects of my innovation strategy. And to add insult to injury, doesn’t this mean our Canadian healthcare systems may invariably be following, rather than leading the world in terms of health \& wellness?
 
 What do you think?
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

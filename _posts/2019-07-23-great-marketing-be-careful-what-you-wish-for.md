@@ -5,7 +5,6 @@ permalink: "/great-marketing-be-careful-what-you-wish-for/"
 excerpt: "By Eric Gombrich A common challenge we encounter with entrepreneurial and early stage companies is a focus on ‘Marketing’ without reciprocal attention being paid to ‘Sales.’  Grant you, this is viewed through the lens of the entrepreneurial venture selling its wares to other organizations, or Busine"
 ---
 
-Read Time:4 Minute, 59 Second 
 *By Eric Gombrich*
 
 A common challenge we encounter with entrepreneurial and early stage companies is a focus on ‘Marketing’ without reciprocal attention being paid to ‘Sales.’  Grant you, this is viewed through the lens of the entrepreneurial venture selling its wares to other organizations, or Business\-to\-Business (B2B), and not consumer\-based sales (B2C).  This context is critical as a previous post touched upon [\[1]](#_ftn1).  But today’s thoughts are focused on the B2B context.
@@ -14,7 +13,7 @@ When exploring with innovators what their goals, objectives are their strategy a
 
 The oft used metaphor is that of a ‘sales funnel’, where “Leads” are pumped into the ‘top’ of the sales process by the Marketing efforts of the organization (i.e., advertising, social media, conferences, etc.), and the sales organization helps those Leads progress through a series of ‘stages’ until they buy, typically indicated by the signing of a contract or issuing a purchase order (again, B2B context).
 
-![](/wp-content/uploads/2019/07/Funnel-241x300.jpg)
+![](/assets/img/posts/Funnel-241x300.jpg)
 
 Source: Sandler.com
 
@@ -41,43 +40,3 @@ Have you ever experienced a mis\-alignment or disconnect between Marketing and S
 [\[1]](#_ftnref1) “[Marketing is to Sales, as ———– is to ————\-](/marketing-is-to-sales-as-_______-is-to-_________/)” (Feb 8, 2015\)
 
 [\[2]](#_ftnref2) [“This isn’t the Field of Dreams”](/field_of_dreams/) (Dec 10, 2015\)
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

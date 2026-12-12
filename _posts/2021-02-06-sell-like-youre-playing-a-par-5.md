@@ -5,7 +5,6 @@ permalink: "/sell-like-youre-playing-a-par-5/"
 excerpt: "I was reading an article in a Golf Digest this morning and read the following: “It requires more forward thinking, more self-restraint and sufferance, risk and reward at once.” They were talking about what it takes to play a par 5 hole well. As I read that it dawned on me that this applies to…"
 ---
 
-Read Time:7 Minute, 42 Second 
 ![](/assets/img/posts/Par5-300x128.jpg)I was reading an article in a Golf Digest this morning and read the following:
 
 *“It requires more forward thinking, more self\-restraint and sufferance, risk and reward at once.”*
@@ -71,43 +70,3 @@ This is not a new concept.  For me it goes back 30 years and was well described
 Effective sales is very much like golf.  The best players out there look at each pin and work backwards knowing they likely have a putt, and a chip, and perhaps a long\-iron, and of course a tee\-shot to start.  They strategically plan from where on the green they would prefer to be taking their putt, such as past the hole coming back towards it, or from before the hole, left or right of the hole, etc.  They then consider from where they would want to take their chip shot to have the best chance of being in that place on the green for the putt.  And they keep strategically planning 2 or 3 steps ahead of where they are right now.
 
 Sales is the same.  Here’s to lots of birdies and eagles….
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

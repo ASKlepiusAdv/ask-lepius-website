@@ -5,7 +5,6 @@ permalink: "/is-it-really-a-partnership/"
 excerpt: "Having recently returned from the HLTH 2022 conference in Las Vegas it became abundantly clear that the term “partnership” is both over-used, and frequently mis-used.  This is also something we’ve routinely seen in the engagements we undertake with clients.  It may seem like a simple issue of termin"
 ---
 
-Read Time:5 Minute, 36 Second 
 Having recently returned from the HLTH 2022 conference in Las Vegas it became abundantly clear that the term “partnership” is both over\-used, and frequently mis\-used.  This is also something we’ve routinely seen in the engagements we undertake with clients.  It may seem like a simple issue of terminology and definition, but we’ve seen how it can have an insidious effect on the growth of a company.![](/assets/img/posts/Handshake-300x176.jpg)
 
 In our experience a “**partner**” – preceded with the term “strategic or not” – is an organization with which you’re contracted that is similarly promoting your solution’s use at scale.  It is not the same as an organization that contracts with you to *use* your solution in pursuit of their own goals; also known as a “**customer**.”
@@ -31,43 +30,3 @@ When a business doesn’t delineate between true customers and partners, both th
 Business are better off to very clearly define and manage customer relationships distinctly from those of partners.  Everything from the “sales cycle” to invoicing to ongoing relationship management are different.  Organizations will perform best when they align KPIs, manage staff, and define processes to be aligned to these realities.
 
 When you say “partner” what are you referring to?
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

@@ -5,7 +5,6 @@ permalink: "/have-you-mapped-your-sales-process/"
 excerpt: "One of our favorite questions to ask of professional sales people and their leaders is “What is your sales process?” The reason we find this question so powerful is that it not only gives us a sense of the individual’s consideration for what they do day-in, and day-out, but it also tends to expose a"
 ---
 
-Read Time:4 Minute, 28 Second 
 One of our favorite questions to ask of professional sales peo![](/assets/img/posts/PREVIEW-define-processes-for-your-team-624x365-300x175.jpg)ple and their leaders is “What is your sales process?”
 
 The reason we find this question so powerful is that it not only gives us a sense of the individual’s consideration for what they do day\-in, and day\-out, but it also tends to expose a far\-too\-often flaw in the approach to sales they are following; the process is too inwardly focused on the sales person’s activity and the selling organization.
@@ -36,47 +35,3 @@ Based on this, the most efficient and productive sales organizations we’ve int
 So which describes your organization?  Have you mapped your sales process to match the customer’s buying process?  Have you even considered the customer’s buying process?
 
 If you’d like help with this, give us a call.
-
- 
-
- 
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

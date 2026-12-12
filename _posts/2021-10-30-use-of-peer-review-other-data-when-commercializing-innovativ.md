@@ -6,7 +6,6 @@ excerpt: "As we’ve written about in previous posts, an honest assessment of ho
 image: "/assets/img/posts/infographic-showing-economics-trends-39390289.jpg"
 ---
 
-Read Time:5 Minute, 55 Second 
 As we’ve written about in previous posts, an honest assessment of how truly innovative a solution may be is critical to success.  Everything from the skills needed to sell it to the role of marketing vs sales in that commercialization strategy are effected by the novelty of the solution.  But here we focus on another consideration in the go\-to\-market strategy that may be effected by that novelty; validation data.
 
 Governed by legal and regulatory controls, pharmaceutical and medical device manufacturers are accustomed to budgeting for, staffing for, and undertaking significant clinical trial efforts as they pursue regulatory clearances or licenses in order to be able to sell their products.  These trials or studies are frequently peer\-reviewed for validity, and then presented at professional conferences and in journals adding to their validity.  Regulatory agencies such as USFDA or their similar agencies in other countries tend to focus on the safety of these products, and the legitimacy of the manufacturer’s claims of their clinical impact.  In fact, after demonstrating safety in their studies a significant part of the regulatory approval process is a review of the marketing materials to be used by the distributors of these products and the claims therein as being supported by the clinical studies.
@@ -32,43 +31,3 @@ As such if the solution you are bringing to market is truly novel, your commerci
 With or without regulatory clearances ala the USFDA or other agencies as appropriate, if the solution is truly novel has the organization budgeted time, money, and staff to initially do the studies customers will demand in order for them to feel confident in the ROI claims being made?  Has the organization budgeted repeating these studies as it moves into new markets, defined as a change in the flow of funds through ‘the system?’  New markets may include going into a new country, a new customer type (payer vs. provider vs. government, etc.), or even a new insurance type (i.e. commercial vs. Medicare).
 
 Has your commercialization model taken the need for this data into account?
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

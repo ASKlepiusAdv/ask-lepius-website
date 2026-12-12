@@ -5,8 +5,6 @@ permalink: "/marketing-is-to-sales-as-_______-is-to-_________/"
 excerpt: "By Eric Gombrich Have you ever taken a standardized or admission test like the SAT or ACT?  Are you like me in that you remember the analogy parts of the test where the pattern goes something along the lines of: Carrot is to Apple, as Car is to _____ A: Steel B: Horse C: Train…"
 ---
 
-Read Time:5 Minute, 51 Second 
-
 *By Eric Gombrich*
 
 Have you ever taken a standardized or admission test like the SAT or ACT?  Are you like me in that you remember the analogy parts of the test where the pattern goes something along the lines of:
@@ -54,47 +52,3 @@ But in the B2B context, the buyer is more often interested in the value they rec
 Value is unique with each buyer, and thus the importance of the sales person.  In this environment, Marketing – while it may do some advertising to drive brand awareness – is predominantly serving in a role of support to the Sales effort; it isn’t necessarily creating demand within the customer base, it is arming the sales person to convey value and in so doing, that drives demand and leads to the transaction.
 
 So how you complete the analogy directly relates to the market you are serving, and your approach to driving demand and completing the transactions.  “Marketing” and “Sales” are therefore dynamic concepts, and not absolute.  So when you hear the terms, what are your biased reactions to them?  Do you automatically complete the analogy before understanding the context and environment?  If so, you aren’t alone.
-
- [![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
- 0 %
-
- [![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0  
-
-0 %
-
- [![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0  
-
-0 %
-
- [![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
- 0 %
-
- [![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0  
-
-0 %
-
- [![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0  
-
-0 %

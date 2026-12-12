@@ -5,7 +5,6 @@ permalink: "/slow-is-smooth-smooth-is-fast/"
 excerpt: "By Eric Gombrich I’m a fan of the television show Modern Family.  My wife and I enjoy the weekly giggles triggered from the various characters’ quirky but real personalities, and the ensuing subtle but smart dialogue.  No laugh track, personalities we see ourselves in, and real-life scenarios combin"
 ---
 
-Read Time:4 Minute, 32 Second 
 *By Eric Gombrich*
 
 I’m a fan of the television show Modern Family.  My wife and I enjoy the weekly giggles triggered from the various characters’ quirky but real personalities, and the ensuing subtle but smart dialogue.  No laugh track, personalities we see ourselves in, and real\-life scenarios combine to provide the two of us a brief reminder to laugh at ourselves.
@@ -47,43 +46,3 @@ How do you think we’re doing in the adoption of telemedicine?
 [\[2]](#_ftnref2) [https://www.theatlantic.com/technology/archive/2012/04/the\-100\-year\-march\-of\-technology\-in\-1\-graph/255573/](https://www.theatlantic.com/technology/archive/2012/04/the-100-year-march-of-technology-in-1-graph/255573/)?
 
 [\[3]](#_ftnref3) The Lancet (1879\) <https://www.ncbi.nlm.nih.gov/books/NBK207141/>
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

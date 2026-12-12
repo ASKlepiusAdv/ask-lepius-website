@@ -5,8 +5,6 @@ permalink: "/our-canadian-opportunity-to-lead-the-world-from-a-health-technology
 excerpt: "By Eric Gombrich “Regulatory Affairs,” “Health Canada,” “Medical Device Regulations,” “the FDA;” in most cases, these terms either send shivers up the spine or mean nothing to those unfamiliar with regulatory initiatives in technology.  But with the explosion of Apps, sensors, wearables, and other n"
 ---
 
-Read Time:3 Minute, 1 Second 
-
 *By Eric Gombrich*
 
 “Regulatory Affairs,” “Health Canada,” “Medical Device Regulations,” “the FDA;” in most cases, these terms either send shivers up the spine or mean nothing to those unfamiliar with regulatory initiatives in technology.  But with the explosion of Apps, sensors, wearables, and other new technologies entering the landscape, regulatory agencies like Health Canada and the FDA are investing resources to establish appropriate regulatory frameworks for these technologies. 
@@ -24,43 +22,3 @@ In light of this, why wouldn’t we as an industry seek to help Health Canada ef
 I think that if we stop trying to avoid the inevitable, stop diminishing the value of our companies by narrowing the use\-case opportunities for our companies, we can assume a global leadership position with these technologies.  That equates to shareholder value, tax revenues, and jobs creations.  And I haven’t even touched upon the benefits to my company to the bottom line of developing, maintaining, and supporting these products in evidence\-\&\-best quality\-based processes.
 
 While it might have a one\-time upfront cost to consider these things, why wouldn’t Canadian health technology companies lead the world from a regulatory perspective?
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

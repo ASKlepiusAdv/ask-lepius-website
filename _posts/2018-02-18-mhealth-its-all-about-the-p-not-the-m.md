@@ -5,8 +5,6 @@ permalink: "/mhealth-its-all-about-the-p-not-the-m/"
 excerpt: "By Eric Gombrich One of the hottest topics in healthcare for the past several years has been ‘mHealth,’ or ‘mobile technology in healthcare.’ Given the proliferation of ‘mobile devices’ in our daily lives, I certainly see how this became an interesting topic to consider. But the buzz about “mHealth”"
 ---
 
-Read Time:3 Minute, 25 Second 
-
 *By Eric Gombrich*
 
 One of the hottest topics in healthcare for the past several years has been ‘mHealth,’ or ‘mobile technology in healthcare.’ Given the proliferation of ‘mobile devices’ in our daily lives, I certainly see how this became an interesting topic to consider. But the buzz about “mHealth” has created an entire category of industry in healthcare that I contend is misguided, and actually clouding efforts to make healthcare better.
@@ -26,43 +24,3 @@ We keep reading analyst reports regarding ‘mHealth’ and how the ‘industry�
 So what’s my point? It’s simply this; the focus shouldn’t be on the devices as being new, but how we have and will continue to change processes based on this more complete, rich data set, ubiquitously available to all stakeholder. To a great extent, we haven’t changed much. My example of the MD issuing a Rx to the patient isn’t happening at scale in Canada not because of technology, but because of policy and the way the doctor is compensated. Yet we’re focused on the ‘m.’ The real promise of the proliferation of these devices and their ability to connect us, and the ensuing expansion of data, is how we change the Process – the ‘p’ – of delivering care to be more effective.
 
 It’s all about the ‘P’ and not about the ‘M.’
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

@@ -5,7 +5,6 @@ permalink: "/can-you-ever-really-buy-a-solution/"
 excerpt: "A few weeks ago I was speaking with a client and the topic of “Buy vs. Build” came up.  If you’re not familiar, the phrase refers to whether an organization should “buy” a solution or “build” their own.  Its commonly used in the software sector although by no means limited to that context.  The reas"
 ---
 
-Read Time:6 Minute, 44 Second 
 ![](/assets/img/posts/384-felix-5422-ae-300x200.jpg)A few weeks ago I was speaking with a client and the topic of “Buy vs. Build” came up.  If you’re not familiar, the phrase refers to whether an organization should “buy” a solution or “build” their own.  Its commonly used in the software sector although by no means limited to that context.  The reason its so common in the software domain is because many organizations have their own information technology (IT) departments, and the skilled engineers and developers in that department often times claim “We can build that” as they attempt to deliver more value to their employer.
 
 Savvy technology leaders realize that “building” a software application is from only writing lines of code.  In addition to writing the code, there’s the need to design it with a lot of consideration on the “User Experience” (UX), Privacy \& Security, and ultimately ongoing support and management of the solution for the long\-term.  Each of these require specific skills and dedicated, ongoing effort that, unless yours is a software development organization, you may not have the necessary skills or processes to do effectively.  The ongoing maintenance and support alone can be daunting; some models suggest that for every $1\.00 of development cost, ongoing maintenance and support can be upwards of $0\.40 (40%) every year thereafter.
@@ -41,43 +40,3 @@ She closed our discussion on this topic by saying “The vendors we like working
 Have you every wondered why your demo went great and the audience loved the solution, but then things slow down to a snails\-pace, or the opportunity simply stalls entirely?  Does your sales process involve consideration and collaboration with the client around all of these other things they have to consider beyond your product?
 
 As I routinely tell my vendor clients….”It ain’t about your product.”
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

@@ -5,8 +5,7 @@ permalink: "/selling-something-innovative-takes-unique-skills/"
 excerpt: "We’ve recently read several articles discussing the shrinking tenure of Sales VPs over the last decade or so, and similar stats for sales representatives themselves.  In some cases, the data suggests the tenure is as short as 19 months, down from 26 months only 2-3 years ago. When exploring why this"
 ---
 
-Read Time:8 Minute, 9 Second 
-![](/wp-content/uploads/2021/11/1_BhRKuIwzXpwkx01y7BzATQ-300x200.jpeg)We’ve recently read several articles discussing the shrinking tenure of Sales VPs over the last decade or so, and similar stats for sales representatives themselves.  In some cases, the data suggests the tenure is as short as 19 months, down from 26 months only 2\-3 years ago.
+![](/assets/img/posts/1_BhRKuIwzXpwkx01y7BzATQ-300x200.jpeg)We’ve recently read several articles discussing the shrinking tenure of Sales VPs over the last decade or so, and similar stats for sales representatives themselves.  In some cases, the data suggests the tenure is as short as 19 months, down from 26 months only 2\-3 years ago.
 
 When exploring why this may be one of the first insights is that it may be unrealistic to bring\-in a senior executive and only give them effectively 5 quarters to assess, strategize, ramp\-up and impart the changes the rest of the senior leadership team expect to change performance.  But even then, as we explored a number of cases there are some common themes emerging in the literature:
 
@@ -64,43 +63,3 @@ Selling something innovative takes unique skills.  Not all sales “rock stars�
 [\[2]](#_ftnref2) “Crossing the Chasm” <https://en.wikipedia.org/wiki/Crossing_the_Chasm>
 
 [\[3]](#_ftnref3) “The Innovator’s Dilemma” <https://en.wikipedia.org/wiki/The_Innovator%27s_Dilemma>
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-1
-100 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

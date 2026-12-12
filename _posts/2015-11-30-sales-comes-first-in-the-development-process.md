@@ -5,8 +5,6 @@ permalink: "/sales-comes-first-in-the-development-process/"
 excerpt: "By Eric Gombrich I’ve seen it time and time again in the enterprise or business-to-business (B2B) industry; a new product is developed after significant effort, and it’s time to start selling it.  But despite initial “marketing research” done to identify what the market wants in terms of features, w"
 ---
 
-Read Time:6 Minute, 26 Second 
-
 *By Eric Gombrich*
 
 I’ve seen it time and time again in the enterprise or business\-to\-business (B2B) industry; a new product is developed after significant effort, and it’s time to start selling it.  But despite initial “marketing research” done to identify what the market wants in terms of features, what customers are willing to pay, and what the magnitude of the target market might be, when the selling begins the results are less than stellar.  Have you been there?
@@ -50,47 +48,3 @@ While it becomes more nuanced, this same concept applies in stages 1 and 2 as we
 Unfortunately, it’s been my experience that far too often the sales effort is an afterthought, only considered at the tail\-end of the development process.  This frequently results in sub\-optimal performance for the organization, and a ‘development debt’ that can undermine the future success of the entire business.
 
 Have you experienced this cycle in your history?  How did you address it?  Would love to hear some alternative approaches.
-
- [![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
- 0 %
-
- [![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0  
-
-0 %
-
- [![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0  
-
-0 %
-
- [![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
- 0 %
-
- [![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0  
-
-0 %
-
- [![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0  
-
-0 %

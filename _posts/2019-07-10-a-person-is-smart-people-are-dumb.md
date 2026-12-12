@@ -6,7 +6,6 @@ excerpt: "By Eric Gombrich My wife and I just returned from seeing To Kill a Moc
 image: "/assets/img/posts/Playbill-e1562799201127.jpg"
 ---
 
-Read Time:5 Minute, 2 Second 
 *By Eric Gombrich*
 
 My wife and I just returned from seeing To Kill a Mockingbird on Broadway in New York.  I can’t rave enough about Aaron Sorkin’s interpretation of the Pulitzer Prize winning Harper Lee classic.  Required reading for most US teenagers (and made into a movie staring Gregory Peck in 1962\), if you’ve not read it the original book was published in 1960 and centers on a fictional (but likely based on someone real) 1930 race\-relations story and criminal trial occurring in the fictional town of Maycomb, Alabama.
@@ -40,43 +39,3 @@ I am in no way suggesting a purchasing committee is a fringe group with nefariou
 To be successful in selling in such a situation, be prepared to get to know each individual, and address their personal motivations and needs.  Or if you’re the incumbent, hope your competition never read or saw To Kill a Mockingbird.
 
 Happy selling Atticus!
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

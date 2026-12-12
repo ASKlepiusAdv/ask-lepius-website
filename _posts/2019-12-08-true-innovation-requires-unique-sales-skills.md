@@ -6,7 +6,6 @@ excerpt: "We recently read and discussed an article from McKinsey & Company enti
 image: "/assets/img/posts/People-Meeting.jpg"
 ---
 
-Read Time:6 Minute, 10 Second 
 We recently read and discussed an article from McKinsey \& Company entitled “[What’s wrong with solutions selling – and how to put it right](https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights/whats-wrong-with-solutions-selling-and-how-to-put-it-right?cid=other-eml-alt-mip-mck&hlkid=5656a8a7b3f741d6ac72248d2089dfac&hctky=9609731&hdpid=0985062c-36a0-444c-8594-2657de98af9f).”  It’s a great analysis of the role a company can play, and the investments it can make, in order to make its sales team more effective.
 
 The authors make the case (paraphrased) that those companies with a sales model focused on high\-volume, transactional activity out\-perform those that focus instead on ‘Solutions Selling’ unless the Solutions Selling organization makes similar investments in sales infrastructure to enable high volume and efficiency.  It’s a great synopsis of what it really takes to enable sales success.
@@ -38,43 +37,3 @@ As such, the salesperson needs to be much more comfortable ‘thinking on their 
 As the bill came, we concluded it’s absolutely crucial that business leaders honestly and accurately consider where their product or solution fits on the scale of commodity to innovation before building a sales model, and investing in the supporting infrastructure for that model if they are to be successful.  We all lamented with brief mentions of various companies who believed their solutions were innovative, when the market didn’t see them as such, and the entrepreneurs who hired really skilled and successful sales people from large, transactional\-focused sales companies who failed miserably in bringing truly innovative solutions to market.  As we walked away from the table, the unanimous conclusion was that this is an often\-times overlooked consideration of business leaders, thinking “sales is sales.”
 
 So how truly innovative is your solution, and have you aligned your sales model to support that?
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

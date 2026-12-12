@@ -5,7 +5,6 @@ permalink: "/why-i-cant-sell-anything/"
 excerpt: "By Eric Gombrich I was recently honored to be asked to serve on a panel at The Thought Leadership on the Sales Profession conference hosted at Stanford University.  If you are like me, you were unaware of this conference, likely because it is relatively new, and I believe long overdue (but that’s an"
 ---
 
-Read Time:6 Minute, 7 Second 
 *By Eric Gombrich*
 
 I was recently honored to be asked to serve on a panel at [The Thought Leadership on the Sales Profession](http://salesthoughtleadership.org/) conference hosted at Stanford University.  If you are like me, you were unaware of this conference, likely because it is relatively new, and I believe long overdue (but that’s another topic).
@@ -45,43 +44,3 @@ As I raised this point at the conference with researchers and colleagues, there 
 ---
 
 [\[1]](#_ftnref1) Mathew Dixon \& Brent Adamson, “[The Challenger Sale](https://www.amazon.com/Challenger-Sale-Control-Customer-Conversation/dp/1591844355/ref=sr_1_1?crid=1LMP8JPSUYPCZ&keywords=the+challenger+sale&qid=1561138607&s=gateway&sprefix=the+challenger%2Caps%2C230&sr=8-1)”, 2011 (Portfolio / Penguin)
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

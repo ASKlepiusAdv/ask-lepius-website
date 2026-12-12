@@ -5,7 +5,6 @@ permalink: "/trust-must-be-two-way/"
 excerpt: "Everything is built on TRUST. Its commonly said that for a customer to buy from you, they need to trust you. That’s 💯% true. What’s not as frequently discussed is that for that client-vendor relationship to thrive, the inverse has to be true as well; the vendor needs to trust the customer. This is c"
 ---
 
-Read Time:2 Minute, 39 Second 
 Everything is built on TRUST.
 
 Its commonly said that for a customer to buy from you, they need to trust you. That’s 💯% true.
@@ -23,43 +22,3 @@ This is why scaling a sales team and sales process too early can fail. It takes 
 Conversely, when the company truly trusts the customer, we’ve seen incredible results. The company doesn’t nickel\-and\-dime the customer to pay for changes; they adjust development timelines to prioritize the customer’s needs; they don’t get hung\-up on contracts and change orders before work begins; and they work around the clock to accelerate things because they trust the customer’s feedback is in both of their best interests.  The changes will not only satisfy the customer, but many others as well.
 
 That bi\-directional trust is critical in almost all customer\-vendor relationships. But never more\-so than in the early days of an innovative solution’s evolution.
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

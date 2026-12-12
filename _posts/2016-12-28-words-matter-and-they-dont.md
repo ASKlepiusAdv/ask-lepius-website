@@ -5,8 +5,6 @@ permalink: "/words-matter-and-they-dont/"
 excerpt: "By Eric Gombrich I was in a meeting a few weeks back and a colleague made the statement “Words matter!”  The context of the statement was that another person had recently said something, and my colleague had bristled at what was said.  It was obvious that my colleague was bothered by what was said. "
 ---
 
-Read Time:6 Minute, 39 Second 
-
 *By Eric Gombrich*
 
 I was in a meeting a few weeks back and a colleague made the statement “Words matter!”  The context of the statement was that another person had recently said something, and my colleague had bristled at what was said.  It was obvious that my colleague was bothered by what was said.  To be clear, what the other person had said was, in my opinion, neither offensive nor egregious.  It was not classically offensive in so much that it was not racist, sexist, religiously\-anchored, or dismissive of any faction of society.  It didn’t even have to do with a favorite NFL team!
@@ -54,47 +52,3 @@ So it’s crucial for marketing and sales professionals to not only choose words
 Experience suggests you too have had communication gaffes at some point in your life.  Do you see any patterns in them?  Do they occur more in your personal or professional lives?  With certain categories of people or professions?
 
 What can you learn from that?
-
- [![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
- 0 %
-
- [![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0  
-
-0 %
-
- [![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0  
-
-0 %
-
- [![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
- 0 %
-
- [![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0  
-
-0 %
-
- [![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0  
-
-0 %

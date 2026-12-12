@@ -5,8 +5,6 @@ permalink: "/field_of_dreams/"
 excerpt: "By Eric Gombrich “If you build it, he will come” is the famous line from the 1989 film “Field of Dreams” starring Kevin Costner as farmer Ray Kinsella, and James Earl Jones as Terence Mann, both dreamers of days gone by with a passion for baseball. The premise of the statement is that if Ray…"
 ---
 
-Read Time:7 Minute, 7 Second 
-
 *By Eric Gombrich*
 
 “If you build it, he will come” is the famous line from the 1989 film “Field of Dreams” starring Kevin Costner as farmer Ray Kinsella, and James Earl Jones as Terence Mann, both dreamers of days gone by with a passion for baseball. The premise of the statement is that if Ray plows\-under his corn and replaces it with a true\-to\-scale major league baseball field, the ghost of his father – and many other historical baseball figures – will come to play ball there, and all will be right in the world. Perhaps a bit sappy for some of you, but for a sentimental sports guy like me, a classic. If you haven’t seen it in the more than 25 years since it was released, not sure you ever will. But I won’t give the ending away, just in case.
@@ -56,47 +54,3 @@ I’m also not suggesting that there should only ever be 1 solution available. S
 I’m not identifying anything a great Product Manager or Marketing expert doesn’t already know. But I am suggesting that in the new digital economy where anyone with a computer and some programming skills can create an ‘App,’ the initial exuberance in seeing a problem they can solve should be tempered with a series of humble questions, like “Why hasn’t someone else solved this problem already?” Chances are, there are some pretty good reasons. That’s not to belie how great your problem\-solving skills are. But it is to suggest that while I’m not necessarily amongst them, I’m confident there are other great problem solvers out there also.
 
 Have you seen solutions built, but no one has come? Do you or someone you know remember seeing a solution to a surface problem and thinking “they just don’t get it?” in deference to the real problem at the foundation?
-
- [![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
- 0 %
-
- [![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0  
-
-0 %
-
- [![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0  
-
-0 %
-
- [![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
- 0 %
-
- [![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0  
-
-0 %
-
- [![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0  
-
-0 %

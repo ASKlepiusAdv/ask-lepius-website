@@ -5,7 +5,6 @@ permalink: "/avoid-regression-to-the-mean-in-your-messaging/"
 excerpt: "Connect the Dots in your messaging A common challenge we see with growing companies is dogmatic need to stick to their core initial messaging.  It’s understandable how this happens.  After bringing a new product or service to the market and thirsty for revenue they offer to sell their offering to an"
 ---
 
-Read Time:3 Minute, 49 Second 
 ## **Connect the Dots in your messaging**
 
 A common challenge we see with growing companies is dogmatic need to stick to their core initial messaging.  It’s understandable how this happens.  After bringing a new product or service to the market and thirsty for revenue they offer to sell their offering to anyone who will pay.  This results in selling the solution to different customers with different problems the customers are looking to solve (aka, “segments”).  Each of those customers sees something in the solution that will or could meet their needs.  And so, they implement the solution.
@@ -25,43 +24,3 @@ When our messaging ‘regresses to the mean’ or begins to be about our feature
 Unfortunately, we see far too often that companies stick to their original founder’s messaging as a rote approach to ‘pitching’ their solution, and then wonder why the message doesn’t resonate with prospects.  When we see a company with a single “sales deck” presentation for all clients, it’s a potential signal that this may be the case.  Even when that presentation includes a slide (or several) that show how the solution can address several problems, it’s not effective.  I as a prospective customer have a specific problem.  I’m not looking at your solution to see what problems it might solve; I’m looking to find a solution to my problem.
 
 It’s far more powerful for marketing and sales to understand the needs and pain points of their prospective customers and craft messages that resonate with their target audience specifically.  This will not only lead to more sales, but help differentiate themselves from their competitors, and build stronger relationships with their customers. By investing time and effort into developing tailored messaging, and then connecting those “message dots” together, businesses can improve their marketing and sales results and achieve long\-term success.
-
-[![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
-0 %
-
-[![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0
-0 %
-
-[![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0
-0 %
-
-[![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
-0 %
-
-[![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0
-0 %
-
-[![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0
-0 %

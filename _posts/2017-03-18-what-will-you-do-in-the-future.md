@@ -5,8 +5,6 @@ permalink: "/what-will-you-do-in-the-future/"
 excerpt: "By Eric Gombrich A few weeks ago I attended a presentation at an engineering school where the researchers showed the work they’re doing in robotics that will progress from specific, purpose-built robotic machines to self-configuring, dynamically capable robots. In other words, today a robot is built"
 ---
 
-Read Time:9 Minute, 37 Second 
-
 *By Eric Gombrich*
 
 A few weeks ago I attended a presentation at an engineering school where the researchers showed the work they’re doing in robotics that will progress from specific, purpose\-built robotic machines to self\-configuring, dynamically capable robots. In other words, today a robot is built to perform a specific task; tomorrow they will be generalists able to do multiple tasks, and they will be able to dynamically make the change themselves.
@@ -60,47 +58,3 @@ I’ve got some ideas. But the point is this; the new world order of healthcare 
 I’m not a physician, nurse, or allied health professional…I’m just a patient. But in this new world order where I have more direct control over when, what, how, and where I receive care, it strikes me that not only does my insurer and health system need to change, but so too do the vendors selling and supporting them.
 
 What do you think?
-
- [![Happy](/wp-content/plugins/booster-extension//assets/icon/happy.svg)](javascript:void(0))
-
- Happy 
-
-0
- 0 %
-
- [![Sad](/wp-content/plugins/booster-extension//assets/icon/sad.svg)](javascript:void(0))
-
- Sad 
-
-0  
-
-0 %
-
- [![Excited](/wp-content/plugins/booster-extension//assets/icon/excited.svg)](javascript:void(0))
-
- Excited 
-
-0  
-
-0 %
-
- [![Sleepy](/wp-content/plugins/booster-extension//assets/icon/sleepy.svg)](javascript:void(0))
-
- Sleepy 
-
-0
- 0 %
-
- [![Angry](/wp-content/plugins/booster-extension//assets/icon/angry.svg)](javascript:void(0))
-Angry
-
-0  
-
-0 %
-
- [![Surprise](/wp-content/plugins/booster-extension//assets/icon/surprise.svg)](javascript:void(0))
-Surprise
-
-0  
-
-0 %
