@@ -13,7 +13,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-weight:700}
 h1,h2{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.005em}
@@ -41,7 +41,20 @@ nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-weight:600;font
 nav a{text-decoration:none;opacity:.9}
 nav a:hover{opacity:1;text-decoration:underline}
 nav .btn{min-height:40px;padding:8px 16px}
-@media(max-width:860px){nav a:not(.btn){display:none}}
+.menu-btn{display:none;background:none;border:1px solid #d5d8ee;border-radius:8px;width:44px;height:44px;padding:11px 10px;cursor:pointer;flex-direction:column;justify-content:space-between}
+.menu-btn span{display:block;height:2px;background:#10142e;border-radius:2px;transition:transform .2s,opacity .2s}
+header.open .menu-btn span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+header.open .menu-btn span:nth-child(2){opacity:0}
+header.open .menu-btn span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+@media(max-width:860px){
+  header .wrap{flex-wrap:nowrap;position:relative}
+  header .logo img{height:38px}
+  .menu-btn{display:flex}
+  nav{display:none;position:absolute;top:100%;left:calc(-1 * max(5vw,16px));right:calc(-1 * max(5vw,16px));background:#fff;border-bottom:1px solid #e6e8f5;box-shadow:0 12px 24px rgba(16,20,46,.12);flex-direction:column;align-items:stretch;gap:0;padding:8px max(5vw,16px) 18px}
+  header.open nav{display:flex}
+  nav a:not(.btn){padding:13px 4px;border-bottom:1px solid #eef0f8;font-size:17px}
+  nav .btn{margin-top:14px;justify-content:center;text-align:center}
+}
 
 /* hero */
 .hero{background:var(--teal);color:#fff;padding-top:clamp(32px,5vw,72px)}
@@ -124,7 +137,7 @@ h3.sub{font-size:24px}
 /* name */
 .name{background:var(--sand)}
 .name .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:center}
-.name img{width:100%;max-width:300px;background:#fff;border-radius:12px;padding:14px}
+.name img{width:100%;height:auto;max-width:300px;background:#fff;border-radius:12px;padding:14px}
 @media(max-width:700px){.name .wrap{grid-template-columns:minmax(0,1fr)}.name img{max-width:240px}}
 
 /* insights */

@@ -15,7 +15,8 @@
 <header>
   <div class="wrap">
     <a class="logo" href="{{ '/' | relative_url }}" aria-label="ASKlepius Advisors home"><img src="{{ '/assets/img/logo-text.webp' | relative_url }}" alt="Asklepius Advisors" width="457" height="100"></a>
-    <nav aria-label="Main">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="main-nav" aria-label="Main">
       <a href="{{ '/#services' | relative_url }}">Services</a>
       <a href="{{ '/#approach' | relative_url }}">Approach</a>
       <a href="{{ '/#results' | relative_url }}">Results</a>
@@ -34,5 +35,11 @@
     <span><a href="{{ '/privacy-policy/' | relative_url }}">Privacy policy</a> · <a href="{{ '/feed/index.xml' | relative_url }}">RSS</a></span>
   </div>
 </footer>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),h=document.querySelector('header');if(!b)return;
+function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');}
+b.addEventListener('click',function(){set(!h.classList.contains('open'));});
+document.querySelectorAll('#main-nav a').forEach(function(a){a.addEventListener('click',function(){set(false);});});})();
+</script>
 </body>
 </html>
