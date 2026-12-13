@@ -137,7 +137,7 @@ h3.sub{font-size:24px}
 /* name */
 .name{background:var(--sand)}
 .name .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:center}
-.name img{width:100%;height:auto;max-width:300px;background:#fff;border-radius:12px;padding:14px}
+.name img{width:100%;height:auto;max-width:300px}
 @media(max-width:700px){.name .wrap{grid-template-columns:minmax(0,1fr)}.name img{max-width:240px}}
 
 /* insights */
