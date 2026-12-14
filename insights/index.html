@@ -10,7 +10,7 @@ redirect_from:
     <h1>Insights</h1>
     <p class="lede">{{ site.data.home.insights_intro }}</p>
     <div class="posts">
-      {% for p in site.posts %}<a href="{{ p.url | relative_url }}"><time>{{ p.date | date: '%B %Y' }}</time><h3>{{ p.title }}</h3></a>{% endfor %}
+      {% for p in site.posts %}<a href="{{ p.url | relative_url }}"><h3>{{ p.title }}</h3></a>{% endfor %}
     </div>
   </div>
 </section>
